@@ -8,5 +8,8 @@ env/
 __pycache__/
 *.pyc
 
+# Node.js dependencies
+node_modules/
+
 # Editor/OS
 .idea/
