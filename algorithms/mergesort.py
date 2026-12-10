@@ -1,9 +1,7 @@
 def mergee_sort(array: list) -> list:
-    # well if the array is array is less or equals 1 element ... its sorted ..
     if len(array) <= 1:
         return array
 
-    # what is this operator? -> // ... im assuming divide with no rest?
     middle = len(array) // 2
 
     left_half = mergee_sort(array[:middle])
