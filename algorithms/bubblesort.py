@@ -1,5 +1,5 @@
 # Simple bublee-sort
-def bublee_sort(array: list) -> list:
+def bubble_sort(array: list) -> list:
     for i in range(len(array)):
         was_swapped = False
 
