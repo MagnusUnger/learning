@@ -13,4 +13,3 @@ def insertion_sort(numbers: list) -> list:
         numbers[j + 1] = to_be_inserted_numba
 
     return numbers
-
