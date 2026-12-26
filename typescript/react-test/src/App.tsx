@@ -1,18 +1,31 @@
-import { useState } from 'react'
-import './App.css'
+import { useState } from 'react';
+
+import type {Page} from "./types/navigation";
+
+import Navbar from "./components/layout/navbar/Navbar";
+
+import Home from "./pages/Home.tsx";
+import Pages from "./pages/Pages.tsx";
+import Components from "./pages/Components.tsx";
+
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [activePage, setActivePage] = useState<Page>("Home");
 
   return (
-    <div>
-      <h1> Hello from openSUSE!</h1>
-      <p>Counter: {count}</p>
-      <button onClick={() => setCount(count +1)} >
-        Increment
-      </button>
-    </div>
-  )
+      <>
+        <Navbar
+            activePage={activePage}
+            onNavigate={setActivePage}
+            onLogin={() => alert("Login clicked!")}
+        />
+      <main>
+        {activePage === "Home" && <Home />}
+        {activePage === "Pages" && <Pages />}
+        {activePage === "Components" && <Components />}
+      </main>
+      </>
+  );
 }
 
 export default App
