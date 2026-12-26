@@ -16,15 +16,11 @@ export default function NavLinks({
         {pages.map((page) => (
             <button
             key={page}
-            className={`nav-link ${
-                activePage === page ? "active" : ""
-            }`}
-            aria-current={
-                activePage === page ? "page" : undefined
-            }
+            className={`nav-link ${activePage === page ? "active" : ""}`}
+            aria-current={activePage === page ? "page" : undefined}
             onClick={() => onNavigate(page)}
             >
-            {page}
+                {page}
             </button>
         ))}
         </nav>
