@@ -1,7 +1,7 @@
-
+import "./Navbar.css";
 
 export default function Navbar(){
     return (
-      <p>maybe one day navbar ...</p>
+      <div className="navbar"> </div>
     );
 }
